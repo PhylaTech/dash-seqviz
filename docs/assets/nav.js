@@ -47,7 +47,7 @@
 
         var gh = document.createElement("a");
         gh.className = "site-nav-github";
-        gh.href = "https://github.com/Full-Spectrum-Analytics/dash-seqviz";
+        gh.href = "https://github.com/PhylaTech/dash-seqviz";
         gh.target = "_blank";
         gh.rel = "noopener";
         gh.textContent = "GitHub";

@@ -15,8 +15,8 @@ setup(
     author=package['author'],
     url='https://dash-seqviz.com',
     project_urls={
-        'Source': 'https://github.com/Full-Spectrum-Analytics/dash-seqviz',
-        'Bug Tracker': 'https://github.com/Full-Spectrum-Analytics/dash-seqviz/issues',
+        'Source': 'https://github.com/PhylaTech/dash-seqviz',
+        'Bug Tracker': 'https://github.com/PhylaTech/dash-seqviz/issues',
         'Documentation': 'https://dash-seqviz.com',
     },
     packages=[package_name, f'{package_name}.integrations'],
