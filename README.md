@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Full-Spectrum-Analytics/dash-seqviz/main/docs/assets/favicon-512.png" alt="dash-seqviz" width="120" height="120">
+  <img src="https://raw.githubusercontent.com/PhylaTech/dash-seqviz/main/docs/assets/favicon-512.png" alt="dash-seqviz" width="120" height="120">
 </p>
 
 # Dash SeqViz
@@ -364,7 +364,7 @@ development setup — environment, building the component, running the tests, an
 previewing the docs site.
 
 - Docs & live explorer: <https://dash-seqviz.com>
-- Source, issues & PRs: <https://github.com/Full-Spectrum-Analytics/dash-seqviz>
+- Source, issues & PRs: <https://github.com/PhylaTech/dash-seqviz>
 
 Releases are automated with
 [release-please](https://github.com/googleapis/release-please): merges to

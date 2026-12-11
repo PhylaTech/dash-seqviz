@@ -4,10 +4,10 @@
   "description": "A wrapper of the javascript DNA, RNA and protein sequence viewer",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Full-Spectrum-Analytics/dash-seqviz.git"
+    "url": "git+https://github.com/PhylaTech/dash-seqviz.git"
   },
   "bugs": {
-    "url": "https://github.com/Full-Spectrum-Analytics/dash-seqviz/issues"
+    "url": "https://github.com/PhylaTech/dash-seqviz/issues"
   },
   "homepage": "https://dash-seqviz.com",
   "keywords": [
