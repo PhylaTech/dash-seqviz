@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.2](https://github.com/PhylaTech/dash-seqviz/compare/v0.5.1...v0.5.2) (2026-12-15)
+
+
+### Documentation
+
+* put the Phyla Technologies logo on the link preview cards ([#41](https://github.com/PhylaTech/dash-seqviz/issues/41)) ([f732c88](https://github.com/PhylaTech/dash-seqviz/commit/f732c8881facca82711f96945b814eff4f9a0873))
+
 ## [0.5.1](https://github.com/PhylaTech/dash-seqviz/compare/v0.5.0...v0.5.1) (2026-12-11)
 
 
